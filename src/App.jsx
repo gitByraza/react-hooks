@@ -8,6 +8,7 @@ import UseReducerPractice from './components/UseReducerPractice.jsx';
 import UseLayoutPractice from './components/UseLayoutPractice.jsx';
 import UserMemoPractice from './components/UserMemoPractice.jsx';
 import UseCallBackPractice from './components/UseCallBackPractice.jsx';
+import CustomHookPractice from './components/CustomHookPractice.jsx';
 
 //export const LoginContext = createContext()
 const App = () => {
@@ -23,7 +24,8 @@ const App = () => {
       {/* <UseReducerPractice /> */}
       {/* <UseLayoutPractice /> */}
       {/* <UserMemoPractice /> */}
-      <UseCallBackPractice />
+      {/* <UseCallBackPractice /> */}
+      <CustomHookPractice />
     </div>
     // </LoginContextProvider>
 
